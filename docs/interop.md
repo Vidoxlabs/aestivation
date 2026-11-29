@@ -1,6 +1,6 @@
 # Aestivation interop
 
-How aestivation meets the family. Every behavior attributed to a sibling below is sourced from that sibling's published repository at the time of writing; where a sibling has not shipped the behavior, it is not claimed.
+How aestivation meets the other systems. Every behavior attributed to another system below is sourced from that system's published repository at the time of writing; where another system has not shipped the behavior, it is not claimed.
 
 ## bloom: the proved shape
 
@@ -35,6 +35,6 @@ Nothing in this section requires myosotis: verdicts and plans are loop records, 
 
 Review reads evidence. When a reviewer's reasons cite material, the retrieval of that material is capillary's province — packets with provenance, budgets, and bounded reads. Aestivation consumes none of it directly; the harness hands the reviewer what capillary retrieved, and the verdict records what the reviewer said. The boundary stays clean: capillary proves where evidence came from, aestivation records what was judged and gates what follows.
 
-## Family
+## Systems
 
-The family law and the full table live in the [capillary repository's family doc](https://github.com/Vidoxlabs/capillary/blob/main/docs/family.md). Short form: seed for the harness foundation, capillary for retrieval, myosotis for memory, aestivation for admission and review, bloom for the harness. Names are ordinary botanical words; provinces stay distinct.
+The naming law and the full table live in the [capillary repository's systems doc](https://github.com/Vidoxlabs/capillary/blob/main/docs/systems.md). Short form: seed for the harness foundation, capillary for retrieval, myosotis for memory, aestivation for admission and review, bloom for the harness. Names are ordinary botanical words; provinces stay distinct.

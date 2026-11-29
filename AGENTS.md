@@ -2,7 +2,7 @@
 
 ## What this is
 
-Aestivation is the admission and review loop in the public bloom agent family. It holds the contracts and modules for the part of agent work that happens before anything opens: propose a plan, validate it against deterministic rules, collect review verdicts, and hold assembly at a gate that only opens when both the rules and a reviewer say go.
+Aestivation is the admission and review loop across the public agent systems. It holds the contracts and modules for the part of agent work that happens before anything opens: propose a plan, validate it against deterministic rules, collect review verdicts, and hold assembly at a gate that only opens when both the rules and a reviewer say go.
 
 This repository holds contracts first, and second a small, dependency-free reference module implementing the rule pack, the verdict ledger, and the gate. Nothing here is a service, a deployed review platform, or a model.
 
@@ -59,7 +59,7 @@ Do not add a model, a retrieval corpus, or a memory store here.
 | Tool faces, skills, hooks, cookbooks | `drosera` |
 | Probes over those libraries | `trellis` |
 | The team workspace a person opens | `bloom` |
-| Family documentation, synced from every public repository | `docs` |
+| Shared documentation, synced from every public repository | `docs` |
 
 ## Skills
 
@@ -67,7 +67,7 @@ This file is the working method. A skill adds instructions and does not open the
 
 ## Agents
 
-One working method lives here. Reviewer judgment is a verdict record, not a new agent file. Do not edit a sibling from this checkout.
+One working method lives here. Reviewer judgment is a verdict record, not a new agent file. Do not edit another system from this checkout.
 
 ## References
 
