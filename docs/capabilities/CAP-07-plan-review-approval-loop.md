@@ -84,11 +84,11 @@ No new tool IDs are introduced by `CAP-07`.
 - Defining seat instruction files or character personas (seats use closed role IDs only).
 - Adding persistence or I/O inside `aestivation` (durable storage belongs to `CAP-13`).
 
-## Family rules and conflicts
+## Shared rules and conflicts
 
 - Role IDs only: `seats` and step assignments use only `chair`, `framing`, `risk`, `coherence`, and `sequencing`, never persona names.
 - Deterministic checks outrank reviewer judgment: `assemblyGate` rejects invalid plans and unsound ledgers regardless of any `approve` verdict.
-- `aestivation` remains a zero-dependency pure reference library with no I/O, no model calls, and no sibling imports.
+- `aestivation` remains a zero-dependency pure reference library with no I/O, no model calls, and no cross-system imports.
 
 ## Open owner decisions
 

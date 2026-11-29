@@ -9,7 +9,7 @@ Plans, verdicts, and the assembly gate
 
 Plan proposal, deterministic validation, review verdicts, and the assembly gate.
 
-Aestivation is the admission and review member of the bloom agent family. Before work opens, it happens here: a plan is proposed, a deterministic rule pack validates it, reviewers record approve or revise verdicts, and a gate holds automatic assembly until the plan is both valid and approved. A revision verdict stops assembly; the reasons say what to change; the next plan is a new proposal.
+Aestivation is the admission and review system for the Vivarium agent platform. Before work opens, it happens here: a plan is proposed, a deterministic rule pack validates it, reviewers record approve or revise verdicts, and a gate holds automatic assembly until the plan is both valid and approved. A revision verdict stops assembly; the reasons say what to change; the next plan is a new proposal.
 
 ## Status
 
@@ -49,9 +49,9 @@ The baseline deterministic rules a plan must pass:
 
 The same plan validates the same way every time, and no review can wave it through. The split runs both ways: no rule pack approves a plan on a reviewer's behalf. Judgment and rules are separate lanes; the gate composes them.
 
-## The family
+## The systems
 
-The family follows one design law: ordinary botanical words for public products, mirroring five flower-named personas.
+These systems follow one design law: ordinary botanical words for public products, named for what each system does.
 
 | Name | Province |
 | :--- | :--- |
@@ -62,7 +62,7 @@ The family follows one design law: ordinary botanical words for public products,
 | [`drosera`](https://github.com/Vidoxlabs/drosera) | Tool faces, skills, hooks, cookbooks |
 | [`trellis`](https://github.com/Vidoxlabs/trellis) | Multi-point testing with dated evidence |
 | [`bloom`](https://github.com/Vidoxlabs/bloom) | The team workspace harness |
-| [`docs`](https://github.com/Vidoxlabs/docs) | Family documentation, synced from every public repository |
+| [`docs`](https://github.com/Vidoxlabs/docs) | Shared documentation, synced from every public repository |
 
 ## Documentation
 
